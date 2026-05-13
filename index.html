@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículum Interactivo | Valentín Bargueño Lozano</title>
+    <meta
+      name="description"
+      content="Currículum interactivo de Valentín Bargueño Lozano: perfil, experiencia, proyectos y contacto."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape--one" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape--two" aria-hidden="true"></div>
+
+    <header class="hero">
+      <nav class="topbar">
+        <p class="brand">Valentín Bargueño Lozano</p>
+        <button
+          id="mode-toggle"
+          class="ghost-btn"
+          type="button"
+          aria-label="Cambiar modo de color"
+        >
+          Cambiar tema
+        </button>
+      </nav>
+
+      <section class="hero-content">
+        <p class="eyebrow">Currículum Interactivo</p>
+        <h1>Técnico Superior en ASIR en transición al desarrollo web</h1>
+        <p class="lead">
+          Perfil técnico con experiencia práctica en frontend con React e
+          integración de servicios basados en inteligencia artificial. Destaco
+          por mi aprendizaje rápido, adaptación y orientación a resultados.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--outline" href="#contacto">Contactar</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="panel" id="perfil">
+        <h2>Perfil</h2>
+        <p>
+          Técnico Superior en Administración de Sistemas Informáticos en Red
+          (ASIR), en evolución hacia el desarrollo web moderno y la integración
+          de soluciones basadas en IA generativa.
+        </p>
+        <ul class="chips">
+          <li>Murcia, España</li>
+          <li>Inglés B1</li>
+        </ul>
+      </section>
+
+      <section class="panel" id="habilidades">
+        <div class="panel-head">
+          <h2>Habilidades</h2>
+          <div class="skill-filters" aria-label="Filtros de habilidades">
+            <button
+              class="filter-btn is-active"
+              data-filter="all"
+              type="button"
+            >
+              Todas
+            </button>
+            <button class="filter-btn" data-filter="frontend" type="button">
+              Frontend
+            </button>
+            <button class="filter-btn" data-filter="backend" type="button">
+              Backend
+            </button>
+            <button class="filter-btn" data-filter="tools" type="button">
+              Herramientas
+            </button>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-type="frontend">Next.js</article>
+          <article class="skill-card" data-type="frontend">React</article>
+          <article class="skill-card" data-type="frontend">Tailwind CSS</article>
+          <article class="skill-card" data-type="frontend">JavaScript</article>
+          <article class="skill-card" data-type="backend">TypeScript</article>
+          <article class="skill-card" data-type="backend">Node.js</article>
+          <article class="skill-card" data-type="backend">Nest.js</article>
+          <article class="skill-card" data-type="backend">REST APIs</article>
+          <article class="skill-card" data-type="backend">Python</article>
+          <article class="skill-card" data-type="tools">Prompt Engineering</article>
+          <article class="skill-card" data-type="backend">PostgreSQL</article>
+          <article class="skill-card" data-type="backend">Prisma</article>
+          <article class="skill-card" data-type="tools">Git</article>
+          <article class="skill-card" data-type="tools">Thunder Client</article>
+          <article class="skill-card" data-type="tools">Copilot</article>
+        </div>
+      </section>
+
+      <section class="panel" id="experiencia">
+        <h2>Experiencia</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">2 años</span>
+            <h3>Diseñador de planos de fibra óptica - Jiher (IIT)</h3>
+            <p>
+              Diseño en despliegue y As Built para proyectos en España y
+              Alemania, con enfoque técnico y calidad documental.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">Prácticas</span>
+            <h3>Desarrollador Frontend - Icar Studio</h3>
+            <p>
+              Desarrollo de interfaces en React e integración con APIs de
+              procesamiento de lenguaje natural para una aplicación con IA
+              generativa.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="proyectos">
+        <h2>Proyectos Destacados</h2>
+        <div class="projects-grid">
+          <article
+            class="project-card"
+            tabindex="0"
+            data-project="Aplicación IA Generativa"
+            data-detail="Desarrollo de una interfaz en React conectada a servicios externos de IA para crear interacciones basadas en prompting."
+          >
+            <h3>Aplicación IA Generativa</h3>
+            <p>
+              Frontend en React con integración de APIs externas de lenguaje
+              natural.
+            </p>
+          </article>
+          <article
+            class="project-card"
+            tabindex="0"
+            data-project="Flujos de Prompting"
+            data-detail="Implementación de lógica de interacción con modelos de IA y organización de prompts para respuestas coherentes y útiles."
+          >
+            <h3>Flujos de Prompting</h3>
+            <p>
+              Diseño de interacciones para mejorar la calidad de respuesta en
+              modelos de IA.
+            </p>
+          </article>
+          <article
+            class="project-card"
+            tabindex="0"
+            data-project="UI Tipo Office"
+            data-detail="Diseño de interfaz funcional orientada a un entorno tipo Office, priorizando claridad visual y productividad del usuario."
+          >
+            <h3>UI Tipo Office</h3>
+            <p>
+              Interfaz funcional para entorno de trabajo con enfoque en
+              usabilidad.
+            </p>
+          </article>
+        </div>
+        <p id="project-output" class="project-output" aria-live="polite">
+          Selecciona un proyecto para ver más detalles.
+        </p>
+      </section>
+
+      <section class="panel" id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Buscáis un desarrollador para vuestro equipo? Hablemos de cómo puedo sumar valor.</p>
+        <div class="contact-actions">
+          <a class="btn btn--solid" href="mailto:asirvalentin92@gmail.com"
+            >asirvalentin92@gmail.com</a
+          >
+          <a
+            class="btn btn--outline"
+            href="https://www.linkedin.com/in/valent%C3%ADn-bargue%C3%B1o-lozano-361b36406/"
+            target="_blank"
+            rel="noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            class="btn btn--outline"
+            href="https://github.com/ValentinBL92"
+            target="_blank"
+            rel="noreferrer"
+            >GitHub</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Actualizado en 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
