@@ -217,12 +217,20 @@ main {
 }
 
 .skill-card {
-  padding: 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  border-radius: 10px;
-  background: #f9f8f4;
-  border: 1px solid #e3dfd5;
-  font-weight: 600;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-2px);
 }
 
 .skill-card.is-hidden {
@@ -278,8 +286,34 @@ main {
   background: #f3f8f7;
   border: 1px dashed #9fc8bf;
   border-radius: 10px;
-  padding: 0.7rem;
+  padding: 0.85rem;
   min-height: 50px;
+  white-space: normal;
+}
+
+.project-output-title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.project-output-summary {
+  margin: 0.45rem 0 0;
+}
+
+.project-output-list {
+  margin: 0.55rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.project-detail-header {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+  color: var(--secondary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
 }
 
 .footer {
